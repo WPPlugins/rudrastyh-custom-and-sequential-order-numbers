@@ -1,0 +1,64 @@
+.cson-rules-table {
+	margin-top: 8px;
+}
+
+.cson-rules-table th,
+.wc-wp-version-gte-70 .woocommerce table.form-table table.cson-rules-table th {
+	text-align: left;
+	padding:15px;
+}
+
+.woocommerce table#cson-rules-table .select2-container{
+	min-width:200px !important;
+}
+
+/* .cson-rules-table th:first-child {
+	width: 19%;
+}
+
+.cson-rules-table th:nth-child(2) {
+	width: 29%;
+}
+
+.cson-rules-table th:nth-child(3),
+.cson-rules-table th:nth-child(4) {
+	width: 20%;
+}
+*/
+.cson-rules-table th:last-child {
+	width: 70px;
+}
+
+.cson-rules-table td {
+	vertical-align: middle;
+	padding:15px;
+}
+
+.woocommerce table.form-table table.cson-rules-table td input.regular-text,
+.woocommerce table.form-table table.cson-rules-table td select {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 100%;
+}
+.cson-rules-table td input.cson-rule-prefix,
+.cson-rules-table td input.cson-rule-suffix{
+	max-width: 150px;
+}
+
+.cson-rule-value-group[hidden],
+.cson-rules-empty[hidden] {
+	display: none;
+}
+.cson-remove-rule{
+	color: var(--wc-destructive, #cc1818);
+}
+
+@media screen and (max-width: 782px) {
+	.cson-rules-table {
+		min-width: 700px;
+	}
+
+	.cson-rules-table-wrap {
+		overflow-x: auto;
+	}
+}
